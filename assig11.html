@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">   <!-- language declared -->
+<head>
+  <meta charset="UTF-8">
+  <title>Accessible Page</title>
+</head>
+<body>
+  <a href="#main">Skip to main content</a>
+  <nav aria-label="Main navigation">
+    <a href="#">Home</a>
+    <a href="#">Help</a>
+  </nav>
+
+  <main id="main">
+    <h1>Accessible Page</h1>
+    <img src="banner.jpg" alt="College building with a green lawn" width="275" height="22">
+    <button aria-label="Close dialog">X</button>
+
+    <p>
+      <label for="search">Search:</label>
+      <input type="text" id="search" name="search" size="35">
+    </p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Navigation Menu</title>
+  <style>
+    /* block: full-width header */
+    header { display: block; background-color: lightgray; text-align: center; padding: 8px; font-size: 12px; }
+    /* inline: text inside the line */
+    .highlight { display: inline; color: red; }
+
+    /* inline-block menu */
+    .menu a {
+      display: inline-block; padding: 5px 6px; margin: 4px 2px;
+      background-color: lightblue; font-size: 12px; text-decoration: none; color: darkblue;
+    }
+    /* float menu */
+    .float-menu a {
+      float: left; padding: 5px 6px; margin: 4px 2px;
+      background-color: lightgreen; font-size: 12px; text-decoration: none; color: darkblue;
+    }
+    /* clear floats */
+    .clear { clear: both; }
+  </style>
+</head>
+<body>
+  <header>My <span class="highlight">Website</span> Navigation</header>
+
+  <div class="menu">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div class="float-menu">
+    <a href="#">Dashboard</a>
+    <a href="#">Profile</a>
+    <a href="#">Messages</a>
+    <a href="#">Logout</a>
+  </div>
+
+  <div class="clear"></div>
+  <p>Content below the menus appears here after clearing the float.</p>
+</body>
+</html>

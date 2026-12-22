@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase Navbar</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .navbar {
+      display: flex; justify-content: space-between; align-items: center;
+      background-color: #222; color: #fff; padding: 0.6rem 1rem;
+    }
+    .logo { font-size: 1.2rem; font-weight: bold; }
+    .nav-links { display: flex; gap: 1.2rem; list-style: none; margin: 0; padding: 0; }
+    .nav-links a, .actions a { color: #fff; text-decoration: none; font-size: 0.85rem; }
+    .nav-links a:hover, .actions a:hover { color: #ffc107; }
+    .actions { display: flex; gap: 1rem; font-weight: bold; }
+    .hero { padding: 0.5rem 1rem; }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .navbar { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+      .nav-links { flex-direction: column; gap: 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">ShopEase</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Categories</a></li>
+      <li><a href="#">Deals</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="actions">
+      <a href="#">Cart &#128722;</a>
+      <a href="#">Login</a>
+    </div>
+  </nav>
+  <div class="hero">
+    <h3 style="margin:0">Welcome to ShopEase!</h3>
+    <p style="margin:0; font-size:0.8rem">Your one-stop destination for all shopping needs.</p>
+  </div>
+</body>
+</html>
